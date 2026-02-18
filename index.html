@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Blog Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h2 class="logo">MyBlog</h2>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#blogs">Blogs</a>
+    <a href="#add">Write Blog</a>
+    <button onclick="toggleTheme()">🌙</button>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Welcome to My Blog</h1>
+  <p>Read. Write. Share your thoughts.</p>
+</section>
+
+<section id="blogs" class="blog-section">
+  <h2>Latest Blogs</h2>
+  <div id="blogContainer" class="blog-container"></div>
+</section>
+
+<section id="add" class="add-blog">
+  <h2>Write a New Blog</h2>
+  <form onsubmit="addBlog(event)">
+    <input type="text" id="title" placeholder="Blog Title" required>
+    <textarea id="content" placeholder="Write your blog here..." required></textarea>
+    <button type="submit">Publish</button>
+  </form>
+</section>
+
+<!-- Read More Modal -->
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <span onclick="closeModal()" class="close">&times;</span>
+    <h2 id="modalTitle"></h2>
+    <p id="modalContent"></p>
+  </div>
+</div>
+
+<footer>
+  <p>© 2026 My Blog Website</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
